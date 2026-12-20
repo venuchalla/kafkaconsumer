@@ -40,7 +40,13 @@
   <properties>
     <app.context-path>/consumer</app.context-path>
   </properties>
-  <dependencies/>
+  <dependencies>
+    <dependency>
+      <groupId>org.springframework.kafka</groupId>
+      <artifactId>spring-kafka</artifactId>
+    </dependency>
+
+  </dependencies>
   <repositories>
     <repository>
       <releases>
